@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .ada-btn {
+    @apply inline-flex items-center justify-center gap-1.5 px-3 py-1.5 text-sm font-bold text-hrw-blue-dark bg-white border-2 border-hrw-blue-dark rounded-md transition-colors cursor-pointer;
+  }
+  .ada-btn:hover:not(:disabled) {
+    @apply bg-hrw-blue-dark text-white;
+  }
+  .ada-btn[aria-pressed="true"] {
+    @apply bg-hrw-blue-dark text-white;
+  }
+  .ada-btn:disabled {
+    @apply opacity-40 cursor-not-allowed;
+  }
+}
+
+*:focus-visible {
+  outline: 2px solid #1d4e89;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+*[role="list"]:focus,
+*[role="listbox"]:focus {
+  outline: none;
+}
+
+aside::-webkit-scrollbar {
+  width: 8px;
+}
+aside::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+aside::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+aside::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
